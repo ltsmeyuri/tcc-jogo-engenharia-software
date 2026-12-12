@@ -1,0 +1,15 @@
+# Sistema macOS
+.DS_Store
+
+# Variáveis de ambiente e segredos
+.env
+*.env
+
+# Dependências e builds
+node_modules/
+dist/
+target/
+
+# IDEs
+.vscode/
+.idea/
